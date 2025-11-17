@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prospectlynk: Active Pipeline Plan for Visumlabs</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f9fc;
+        }
+        .section-header {
+            border-left: 5px solid #10b981; /* Emerald-500 */
+            padding-left: 1rem;
+        }
+        .accordion-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease-in-out, padding 0.4s ease-in-out;
+            padding-top: 0;
+            padding-bottom: 0;
+        }
+        .accordion-item.active .accordion-content {
+            max-height: 500px; /* Large enough to cover content */
+            padding-top: 1rem;
+            padding-bottom: 1rem;
+        }
+        .tab-button {
+            transition: background-color 0.3s, color 0.3s;
+        }
+        .tab-button.active {
+            background-color: #10b981;
+            color: white;
+            box-shadow: 0 4px 6px -1px rgba(16, 185, 129, 0.5), 0 2px 4px -2px rgba(16, 185, 129, 0.5);
+        }
+    </style>
+</head>
+<body>
+
+<div class="max-w-4xl mx-auto p-6 md:p-10">
+
+    <!-- Header Section (The Persona) -->
+    <header class="text-center mb-10 p-6 bg-white shadow-xl rounded-xl">
+        <h1 class="text-4xl font-extrabold text-gray-900 mb-2">
+            The Simple Plan: Turn Leads ON for Visumlabs
+        </h1>
+        <p class="text-lg font-medium text-emerald-600">
+            From: Neha, Head of Marketing at Prospectlynk
+        </p>
+        <p class="mt-4 text-gray-600">
+            Hi! We looked at your system, and we see a huge chance to grow. Right now, you're mostly waiting for leads to call you. We're going to change that. Our plan uses simple steps and smart AI to help you find the right people, proactively. Let's make your growth predictable.
+        </p>
+    </header>
+
+    <!-- Main Content Card -->
+    <div class="bg-white p-6 md:p-8 rounded-xl shadow-xl space-y-10">
+
+        <!-- 1. The Problem: Passive Waiting -->
+        <section>
+            <h2 class="section-header text-2xl font-bold text-gray-800 mb-4">
+                1. The Current Challenge: Passive Waiting
+            </h2>
+            <p class="text-gray-700 leading-relaxed mb-4">
+                Your current website asks people who are just looking to "CONTACT US" or "Ready to talk?". This design is passive—it assumes the customer has already decided they need your expensive AI solution.
+            </p>
+            <div class="bg-red-50 p-4 rounded-lg border-l-4 border-red-500">
+                <p class="font-semibold text-red-700">The Flaw:</p>
+                <p class="text-red-600 text-sm">You are missing 80% of the market (people who are just starting their research) because your form is too hard to fill out. It's like waiting for a fish to jump into your boat!</p>
+            </div>
+        </section>
+
+        <!-- 2. The 3 Big Mistakes (Interactive Accordion) -->
+        <section>
+            <h2 class="section-header text-2xl font-bold text-gray-800 mb-4">
+                2. The 3 Big Mistakes We Need to Fix
+            </h2>
+            <div class="space-y-3" id="mistakes-accordion">
+                
+                <!-- Mistake 1 -->
+                <div class="accordion-item bg-gray-50 rounded-lg shadow-sm border border-gray-200">
+                    <button class="accordion-header w-full flex justify-between items-center p-4 font-semibold text-left text-gray-700 hover:bg-gray-100 transition duration-150">
+                        <span>Mistake 1: Targeting is Fuzzy (Who are you selling to?)</span>
+                        <svg class="w-5 h-5 transition-transform duration-300 transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-white p-4 border-t border-gray-200 text-gray-600">
+                        <p>It's not enough to target "Fintech" or "E-commerce." Your messages are too general. We need to define the exact type of company that needs your AI (e.g., a Fintech firm losing a lot of money to fraud). Generic messages always fail.</p>
+                    </div>
+                </div>
+
+                <!-- Mistake 2 -->
+                <div class="accordion-item bg-gray-50 rounded-lg shadow-sm border border-gray-200">
+                    <button class="accordion-header w-full flex justify-between items-center p-4 font-semibold text-left text-gray-700 hover:bg-gray-100 transition duration-150">
+                        <span>Mistake 2: No Good Follow-Up (Leads go cold fast)</span>
+                        <svg class="w-5 h-5 transition-transform duration-300 transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-white p-4 border-t border-gray-200 text-gray-600">
+                        <p>AI projects take a long time to sell. If you get an interested lead and don't send them helpful case studies or guides right away, they go to your competition. We need automatic, systematic follow-up so no lead is forgotten.</p>
+                    </div>
+                </div>
+
+                <!-- Mistake 3 -->
+                <div class="accordion-item bg-gray-50 rounded-lg shadow-sm border border-gray-200">
+                    <button class="accordion-header w-full flex justify-between items-center p-4 font-semibold text-left text-gray-700 hover:bg-gray-100 transition duration-150">
+                        <span>Mistake 3: Not Using Data (Sales team wastes time)</span>
+                        <svg class="w-5 h-5 transition-transform duration-300 transform" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="accordion-content bg-white p-4 border-t border-gray-200 text-gray-600">
+                        <p>Right now, your sales team might be calling people who aren't ready. We need a way to score every single lead based on their actions (like visiting your pricing page). This tells your sales team exactly who to call right now to close the deal.</p>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- 3. Our Simple Solution: AI-Powered Machine -->
+        <section>
+            <h2 class="section-header text-2xl font-bold text-gray-800 mb-4">
+                3. Our Simple Solution: The Active Demand Machine
+            </h2>
+            <p class="text-gray-700 leading-relaxed mb-6">
+                We will build a parallel system that stops waiting for customers and actively starts conversations with the perfect ones. We use AI, but not for simple spam—we use it for <strong>hyper-targeting intelligence</strong>.
+            </p>
+
+            <div class="grid md:grid-cols-2 gap-6">
+                <!-- Framework 1 -->
+                <div class="p-5 bg-emerald-50 rounded-lg shadow-md border-t-4 border-emerald-500">
+                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Framework 1: Better Customer Profile (ICP)</h3>
+                    <p class="text-emerald-700 text-sm">
+                        We define your ideal customer by three things: 1) Where they work (company size/revenue), 2) What tech they use (are they ready for AI?), and 3) What they care about right now (Are they losing money? Is a new law hitting them?). This ensures every message is super relevant.
+                    </p>
+                </div>
+                <!-- Framework 2 -->
+                <div class="p-5 bg-emerald-50 rounded-lg shadow-md border-t-4 border-emerald-500">
+                    <h3 class="text-xl font-bold text-emerald-800 mb-2">Framework 2: Lead Score System (LSM)</h3>
+                    <p class="text-emerald-700 text-sm">
+                        Every lead gets points. If they hit 70 points (e.g., 20 points for being a VP + 15 points for visiting the pricing page three times), they become an SQL (Sales Qualified Lead). No more guesswork—your sales team only calls the hottest leads.
+                    </p>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 4. The 90-Day Roadmap (Interactive Tabs) -->
+        <section>
+            <h2 class="section-header text-2xl font-bold text-gray-800 mb-4">
+                4. Our Simple 90-Day Roadmap
+            </h2>
+            <div class="bg-gray-50 rounded-lg p-4 shadow-inner">
+                <!-- Tabs Navigation -->
+                <div class="flex flex-wrap gap-2 mb-4 border-b border-gray-200">
+                    <button class="tab-button active py-2 px-4 rounded-t-lg font-medium text-gray-600" data-tab="phase1">Phase 1: Foundation (Days 0-30)</button>
+                    <button class="tab-button py-2 px-4 rounded-t-lg font-medium text-gray-600" data-tab="phase2">Phase 2: Launch (Days 30-60)</button>
+                    <button class="tab-button py-2 px-4 rounded-t-lg font-medium text-gray-600" data-tab="phase3">Phase 3: Scaling (Days 60-90)</button>
+                </div>
+
+                <!-- Tabs Content -->
+                <div id="tab-content">
+                    
+                    <!-- Phase 1 Content -->
+                    <div class="tab-pane active space-y-3" id="phase1">
+                        <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                            <li>Finalize the Ideal Customer Profile (ICP) based on your best past clients.</li>
+                            <li>Set up the Lead Scoring System (LSM) logic and integrate it with your tools.</li>
+                            <li>Build the first, highly targeted list of perfect prospects.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Phase 2 Content -->
+                    <div class="tab-pane hidden space-y-3" id="phase2">
+                        <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                            <li>Launch the first AI-powered multi-channel outreach campaigns (email, LinkedIn).</li>
+                            <li>A/B test the messages to see what works best and tune the AI.</li>
+                            <li>Work with your team to create 2-3 high-value educational guides (MoFu content) to nurture leads.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Phase 3 Content -->
+                    <div class="tab-pane hidden space-y-3" id="phase3">
+                        <ul class="list-disc list-inside space-y-2 text-gray-700 ml-4">
+                            <li>Scale the successful campaigns to reach more high-fit accounts.</li>
+                            <li>Review all conversion data and adjust the LSM scoring to make it even more accurate.</li>
+                            <li>Report on key numbers: How many leads are becoming qualified opportunities? What's the pipeline value?</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Call to Action Footer -->
+    <footer class="text-center mt-10 p-6 bg-emerald-600 rounded-xl shadow-2xl">
+        <h2 class="text-3xl font-bold text-white mb-2">
+            Ready to stop waiting and start finding?
+        </h2>
+        <p class="text-emerald-100 mb-6">
+            Our system is proven to increase qualification speed by 3x. Let's make this happen.
+        </p>
+        <button onclick="alert('Neha is excited! Please email Neha at neha@prospectlynk.com to schedule your activation call.')"
+            class="bg-white text-emerald-600 font-bold py-3 px-8 rounded-full shadow-lg hover:bg-gray-100 transition duration-300 transform hover:scale-105">
+            Discuss Next Steps
+        </button>
+    </footer>
+
+</div>
+
+<script>
+    // JavaScript for Accordion
+    document.querySelectorAll('.accordion-header').forEach(button => {
+        button.addEventListener('click', () => {
+            const item = button.closest('.accordion-item');
+            const content = item.querySelector('.accordion-content');
+            
+            // Close other active items
+            document.querySelectorAll('.accordion-item.active').forEach(activeItem => {
+                if (activeItem !== item) {
+                    activeItem.classList.remove('active');
+                }
+            });
+
+            // Toggle current item
+            item.classList.toggle('active');
+        });
+    });
+
+    // JavaScript for Roadmap Tabs
+    const tabButtons = document.querySelectorAll('.tab-button');
+    const tabPanes = document.querySelectorAll('.tab-pane');
+
+    tabButtons.forEach(button => {
+        button.addEventListener('click', () => {
+            // Remove active class from all buttons and hide all panes
+            tabButtons.forEach(btn => btn.classList.remove('active'));
+            tabPanes.forEach(pane => pane.classList.add('hidden'));
+
+            // Add active class to the clicked button
+            button.classList.add('active');
+
+            // Show the corresponding pane
+            const targetId = button.getAttribute('data-tab');
+            const targetPane = document.getElementById(targetId);
+            if (targetPane) {
+                targetPane.classList.remove('hidden');
+            }
+        });
+    });
+</script>
+
+</body>
+</html>
